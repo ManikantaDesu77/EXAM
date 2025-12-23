@@ -1,0 +1,25 @@
+.container{
+background: linear-gradient(green, rgb(229, 226, 226)); 
+}
+.c1{
+    justify-content: space-between;
+}
+.nav{
+margin-right: 20px;
+border-color: red;
+}
+.c3{
+    text-align: center;
+}
+.b5{
+    align-items: center;
+    color: white;
+    background-color: red;
+    border-radius: 10px;
+    height: 30px;
+    margin-left: 550px;
+    
+}
+.b5 :hover{
+    color: aquamarine;
+}
